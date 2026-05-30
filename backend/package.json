@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "translation-job": "node scripts/runTranslationJob.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "axios-retry": "^4.5.0",
+    "bing-translate-api": "^4.0.2",
+    "compromise": "^14.14.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.1",
+    "firebase-admin": "^13.9.0",
+    "franc": "^6.2.0",
+    "idioms": "^0.0.2",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^4.2.1",
+    "nodemon": "^3.1.7",
+    "openai": "^4.71.1",
+    "punycode": "^2.3.1",
+    "remove-punctuation": "^0.0.4",
+    "word-definition": "^2.1.6"
+  }
+}

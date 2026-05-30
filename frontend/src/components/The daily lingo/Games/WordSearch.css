@@ -1,0 +1,98 @@
+.word-search-game {
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  
+  .word-search-hints ol {
+    list-style: decimal;
+    padding-left: 1.25rem;
+  }
+  
+  .word-search-grid {
+    --ws-cell-size: 32px;
+    display: inline-block;
+    margin: 20px auto;
+    max-width: 100%;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  @media (max-width: 768px) {
+    .word-search-grid {
+      --ws-cell-size: min(
+        32px,
+        calc((100vw - 56px) / var(--ws-cols, 10))
+      );
+    }
+  }
+  
+  .grid-row {
+    display: flex;
+  }
+  
+  .grid-cell {
+    width: var(--ws-cell-size);
+    height: var(--ws-cell-size);
+    min-width: var(--ws-cell-size);
+    min-height: var(--ws-cell-size);
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(12px, 3.2vw, 18px);
+    font-weight: 600;
+    cursor: pointer;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .grid-cell.selected {
+    background-color: yellow;
+  }
+  
+  .grid-cell.found {
+    color: #000;
+    font-weight: bold;
+  }
+
+  .grid-cell.found:not(.found--flash) {
+    background-color: lightgreen;
+  }
+
+  @keyframes wordsearch-reveal-flash {
+    0%, 100% {
+      background-color: #ffcccc;
+    }
+    50% {
+      background-color: #ff9494;
+    }
+  }
+
+  /* After a hint, stay red; animation only while .revealed-hint--flash is set (once per reveal). */
+  .grid-cell.revealed-hint {
+    background-color: #ffcccc;
+    color: #a00;
+  }
+
+  .grid-cell.revealed-hint--flash {
+    animation: wordsearch-reveal-flash 0.85s ease-in-out 3;
+  }
+
+  @keyframes wordsearch-found-flash {
+    0%,
+    100% {
+      background-color: #b2ffb2;
+    }
+    50% {
+      background-color: #6ee7b7;
+    }
+  }
+
+  .grid-cell.found--flash {
+    animation: wordsearch-found-flash 0.85s ease-in-out 3;
+  }
+  

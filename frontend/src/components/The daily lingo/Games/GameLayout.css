@@ -1,0 +1,72 @@
+.game-layout-card {
+  background: #fff;
+  color: #111;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 0 auto;
+  max-width: 900px;
+  min-height: 400px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.game-layout-body {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  padding: 32px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.game-layout-puzzle {
+  flex: 2;
+  min-width: 260px;
+  max-width: 520px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+}
+
+.game-layout-sidebar {
+  flex: 1;
+  min-width: 240px;
+  max-width: 340px;
+  border-left: 1px solid #eee;
+  padding-left: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: auto;
+}
+
+@media (max-width: 768px) {
+  .game-layout-card {
+    min-height: unset;
+  }
+
+  .game-layout-body {
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .game-layout-puzzle {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow: visible;
+  }
+
+  .game-layout-sidebar {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+  }
+}

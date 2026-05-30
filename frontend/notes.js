@@ -1,0 +1,3 @@
+/*
+I want a translation react JS component which when you hover over a word (in a selected language: this should be a tickbox as to which language you want to see the text in) or a associated word within a phrase ( Account for idiomatic expressions, common phase patterns, cultural nuances, context-dependent phrases between languages when considering phrases) it shows the english translation e.g. hover over "onion" a popover appears with "cebolla", likewise, hover over "Lueve a cántaros" and the popover appears with "it's raining lots" etc.
+*/

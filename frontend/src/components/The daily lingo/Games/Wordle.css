@@ -1,0 +1,72 @@
+.wordle-game {
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  .wordle-board {
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 100%;
+  }
+  
+  .wordle-row {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .wordle-cell {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-transform: uppercase;
+  }
+
+  @media (max-width: 768px) {
+    .wordle-cell {
+      width: min(40px, calc((100vw - 80px) / var(--wordle-cols, 5)));
+      height: min(40px, calc((100vw - 80px) / var(--wordle-cols, 5)));
+      font-size: clamp(14px, 4vw, 1.2em);
+    }
+  }
+  
+  .wordle-cell.correct {
+    background-color: #6aaa64;
+    color: white;
+  }
+  
+  .wordle-cell.present {
+    background-color: #c9b458;
+    color: white;
+  }
+  
+  .wordle-cell.absent {
+    background-color: #787c7e;
+    color: white;
+  }
+  
+  .wordle-input {
+    margin: 10px auto;
+  }
+  
+  .reset-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+  }
+  
+  .reset-button:hover {
+    background-color: #45a049;
+  }
+  

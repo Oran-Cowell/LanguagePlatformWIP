@@ -1,0 +1,124 @@
+{
+    "description": "You’ve just joined a new gym and want to get started. Talk to the staff and other gym-goers to figure out the best workout plan, avoid common mistakes, and get comfortable in this new environment.",
+    "topics": ["Health", "Fitness", "Social Interaction"],
+    "end": "end",
+    "questions": {
+      "question 1": {
+        "question": "Hey! First time here? Need help getting started?",
+        "listenOptions": [
+          { "text": "Hey! First time here? Need help getting started?", "correct": true },
+          { "text": "Do you want to leave now?", "correct": false },
+          { "text": "Are you looking for the pool?", "correct": false }
+        ],
+        "responseOne": [2, "Yeah, I’m not sure where to begin."],
+        "responseTwo": [3, "Just looking around for now, thanks."],
+        "responseThree": [4, "Is there a trainer available?"]
+      },
+      "question 2": {
+        "question": "Totally normal. What’s your goal — strength, cardio, weight loss?",
+        "listenOptions": [
+          { "text": "Totally normal. What’s your goal — strength, cardio, weight loss?", "correct": true },
+          { "text": "Do you want to cancel your membership?", "correct": false },
+          { "text": "Are you looking for the locker room?", "correct": false }
+        ],
+        "responseOne": [5, "I want to build muscle."],
+        "responseTwo": [6, "Mainly cardio and endurance."],
+        "responseThree": [7, "I just want to get healthier overall."]
+      },
+      "question 3": {
+        "question": "No problem! There’s a tour later if you want to join.",
+        "listenOptions": [
+          { "text": "No problem! There’s a tour later if you want to join.", "correct": true },
+          { "text": "The gym is closing soon.", "correct": false },
+          { "text": "You need to pay now.", "correct": false }
+        ],
+        "responseOne": [5, "That sounds helpful — when is it?"],
+        "responseTwo": [8, "Actually, could you show me the machines?"],
+        "responseThree": [4, "I’ll ask a trainer, thanks!"]
+      },
+      "question 4": {
+        "question": "Yeah, Jamie’s on the floor now — she’s great with beginners.",
+        "listenOptions": [
+          { "text": "Yeah, Jamie’s on the floor now — she’s great with beginners.", "correct": true },
+          { "text": "Jamie is not here today.", "correct": false },
+          { "text": "You need to bring your own towel.", "correct": false }
+        ],
+        "responseOne": [5, "Awesome, I’ll go talk to her."],
+        "responseTwo": [9, "What’s her specialty?"],
+        "responseThree": [6, "Do I need to book a session first?"]
+      },
+      "question 5": {
+        "question": "Then start with compound lifts: squats, deadlifts, bench. Focus on form.",
+        "listenOptions": [
+          { "text": "Then start with compound lifts: squats, deadlifts, bench. Focus on form.", "correct": true },
+          { "text": "Only do cardio exercises.", "correct": false },
+          { "text": "You should avoid lifting weights.", "correct": false }
+        ],
+        "responseOne": [10, "Should I do free weights or machines?"],
+        "responseTwo": [8, "Where can I learn the form properly?"],
+        "responseThree": ["end", "Thanks, I’ll give that a try!"]
+      },
+      "question 6": {
+        "question": "Treadmills, rowers, bikes — great for endurance. Intervals work best.",
+        "listenOptions": [
+          { "text": "Treadmills, rowers, bikes — great for endurance. Intervals work best.", "correct": true },
+          { "text": "Only use the sauna.", "correct": false },
+          { "text": "You should not do any cardio.", "correct": false }
+        ],
+        "responseOne": [10, "How long should I work out each session?"],
+        "responseTwo": ["end", "Cool, I’ll try the rower."],
+        "responseThree": [9, "Is there a class for that?"]
+      },
+      "question 7": {
+        "question": "In that case, balance both cardio and strength — full body routines help.",
+        "listenOptions": [
+          { "text": "In that case, balance both cardio and strength — full body routines help.", "correct": true },
+          { "text": "Only do upper body workouts.", "correct": false },
+          { "text": "Skip workouts on weekends.", "correct": false }
+        ],
+        "responseOne": [10, "How often should I come each week?"],
+        "responseTwo": [8, "Is there a plan I can follow?"],
+        "responseThree": ["end", "Thanks, that helps a lot!"]
+      },
+      "question 8": {
+        "question": "Sure! Each machine has a diagram, but I can demo a few for you.",
+        "listenOptions": [
+          { "text": "Sure! Each machine has a diagram, but I can demo a few for you.", "correct": true },
+          { "text": "You must use only one machine.", "correct": false },
+          { "text": "Machines are not allowed for beginners.", "correct": false }
+        ],
+        "responseOne": [10, "Let’s start with legs."],
+        "responseTwo": ["end", "Thanks, I’ll follow the signs for now."],
+        "responseThree": [9, "What’s the best beginner-friendly machine?"]
+      },
+      "question 9": {
+        "question": "Jamie does strength and rehab — perfect if you’re new or recovering.",
+        "listenOptions": [
+          { "text": "Jamie does strength and rehab — perfect if you’re new or recovering.", "correct": true },
+          { "text": "Jamie only teaches advanced classes.", "correct": false },
+          { "text": "Jamie is the gym manager.", "correct": false }
+        ],
+        "responseOne": [10, "Good to know — I’ll talk to her."],
+        "responseTwo": ["end", "Rehab sounds useful. I’ll ask about it."],
+        "responseThree": [8, "What’s the best way to book a session?"]
+      },
+      "question 10": {
+        "question": "Start slow: 3 times a week, 45 minutes each. Consistency beats intensity.",
+        "listenOptions": [
+          { "text": "Start slow: 3 times a week, 45 minutes each. Consistency beats intensity.", "correct": true },
+          { "text": "Work out every day for two hours.", "correct": false },
+          { "text": "Only come to the gym once a month.", "correct": false }
+        ],
+        "responseOne": ["end", "Thanks! That makes sense."],
+        "responseTwo": ["end", "I’m ready to commit now."],
+        "responseThree": ["end", "Appreciate the advice — I’m off to the floor!"]
+      },
+      "end": {
+        "question": "You grab your towel and head toward your first workout. It begins now.",
+        "responseOne": ["end", "Let’s do this."],
+        "responseTwo": ["end", "Starting small, but I’ll be back tomorrow."],
+        "responseThree": ["end", "This is the beginning of something good."]
+      }
+    }
+  }
+  
